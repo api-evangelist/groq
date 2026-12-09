@@ -82,7 +82,7 @@ Everything profiled for Groq is published on APIs.io rather than in this reposit
 - [Groq Models API](https://apis.io/apis/groq/groq-models-api/) — The Models API from Groq — 2 operation(s) for models.
 - [Groq Reranking API](https://apis.io/apis/groq/groq-reranking-api/) — The Reranking API from Groq — 1 operation(s) for reranking.
 - [Groq Responses API](https://apis.io/apis/groq/groq-responses-api/) — The Responses API from Groq — 1 operation(s) for responses.
-- [Groq Chat Completions API](https://apis.io/apis/groq/groq-chat-completions-api/) — The Chat Completions API from Groq — 1 operation(s) for chat completions.
+- [Groq Chat Completions API](https://apis.io/apis/groq/groq-chat-completions-api/) — The Chat Completions API from Groq, for chat completions.
 
 ### Published properties
 
@@ -100,17 +100,48 @@ Individual events and webhooks the provider emits.
 
 - [/chat/completions](https://apis.io/channels/groq/chat-completions/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/groq/](https://apis.io/graphqls/groq/groq-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Groq Agentic Access](https://apis.io/agentic-access/groq/groq-agentic-access/)
+
+#### JSON Schema (26)
+
+The data models the API reads and writes.
+
+- [Batch](https://apis.io/schemas/groq/groq-batch/)
+- [CreateChatCompletionRequest](https://apis.io/schemas/groq/groq-create-chat-completion-request/)
+- [CreateChatCompletionResponse](https://apis.io/schemas/groq/groq-create-chat-completion-response/)
+- [CreateEmbeddingRequest](https://apis.io/schemas/groq/groq-create-embedding-request/)
+- [CreateEmbeddingResponse](https://apis.io/schemas/groq/groq-create-embedding-response/)
+- [CreateFileRequest](https://apis.io/schemas/groq/groq-create-file-request/)
+- [CreateFineTuningRequest](https://apis.io/schemas/groq/groq-create-fine-tuning-request/)
+- [CreateResponseRequest](https://apis.io/schemas/groq/groq-create-response-request/)
+- [CreateResponseResponse](https://apis.io/schemas/groq/groq-create-response-response/)
+- [CreateSpeechRequest](https://apis.io/schemas/groq/groq-create-speech-request/)
+- [CreateTranscriptionRequest](https://apis.io/schemas/groq/groq-create-transcription-request/)
+- [CreateTranscriptionResponseJson](https://apis.io/schemas/groq/groq-create-transcription-response-json/)
+- [CreateTranslationRequest](https://apis.io/schemas/groq/groq-create-translation-request/)
+- [CreateTranslationResponseJson](https://apis.io/schemas/groq/groq-create-translation-response-json/)
+- [DeleteFileResponse](https://apis.io/schemas/groq/groq-delete-file-response/)
+- [DeleteFineTuningResponse](https://apis.io/schemas/groq/groq-delete-fine-tuning-response/)
+- [DeleteModelResponse](https://apis.io/schemas/groq/groq-delete-model-response/)
+- [File](https://apis.io/schemas/groq/groq-file/)
+- [ListBatchesResponse](https://apis.io/schemas/groq/groq-list-batches-response/)
+- [ListFilesResponse](https://apis.io/schemas/groq/groq-list-files-response/)
+- [ListFineTuningsResponse](https://apis.io/schemas/groq/groq-list-fine-tunings-response/)
+- [ListModelsResponse](https://apis.io/schemas/groq/groq-list-models-response/)
+- [Model](https://apis.io/schemas/groq/groq-model/)
+- [ReadFineTuningResponse](https://apis.io/schemas/groq/groq-read-fine-tuning-response/)
+- [RerankingRequest](https://apis.io/schemas/groq/groq-reranking-request/)
+- …and 1 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Groq Context](https://apis.io/jsonld/groq/groq-context/)
 
 #### Collections (10)
 
@@ -127,11 +158,26 @@ Postman and Open Collection request collections.
 - [GroqCloud Audio Reranking API](https://apis.io/collections/groq/open-groq-reranking-api/)
 - [GroqCloud Audio Responses API](https://apis.io/collections/groq/open-groq-responses-api/)
 
-#### Governance rules (1)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Groq Audio Api Phrasing Overlay](https://apis.io/overlays/groq/groq-audio-api-phrasing-overlay/)
+- [Groq Batch Api Phrasing Overlay](https://apis.io/overlays/groq/groq-batch-api-phrasing-overlay/)
+- [Groq Chat Completions Api Phrasing Overlay](https://apis.io/overlays/groq/groq-chat-completions-api-phrasing-overlay/)
+- [Groq Embeddings Api Phrasing Overlay](https://apis.io/overlays/groq/groq-embeddings-api-phrasing-overlay/)
+- [Groq Files Api Phrasing Overlay](https://apis.io/overlays/groq/groq-files-api-phrasing-overlay/)
+- [Groq Fine Tuning Api Phrasing Overlay](https://apis.io/overlays/groq/groq-fine-tuning-api-phrasing-overlay/)
+- [Groq Models Api Phrasing Overlay](https://apis.io/overlays/groq/groq-models-api-phrasing-overlay/)
+- [Groq Reranking Api Phrasing Overlay](https://apis.io/overlays/groq/groq-reranking-api-phrasing-overlay/)
+- [Groq Responses Api Phrasing Overlay](https://apis.io/overlays/groq/groq-responses-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Groq — asyncapi rules](https://apis.io/rules/groq/groq-asyncapi-spectral-rules/)
+- [Groq API Rules](https://apis.io/rules/groq/groq-rules/)
 
 #### Security (4)
 
@@ -166,23 +212,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://groq.com/)
 - [Documentation](https://console.groq.com/docs)
+- [Getting started](https://console.groq.com/docs/production-readiness/security-onboarding)
+- [API reference](https://console.groq.com/docs/api-reference)
+- [Changelog](https://console.groq.com/docs/changelog)
 - [Blog](https://groq.com/blog)
+- [Security](https://groq.com/security)
+- [Compliance](https://groq.com/security)
+- [Terms of service](https://groq.com/terms-of-use)
+- [Privacy policy](https://groq.com/privacy-policy)
 - [GitHub](https://github.com/groq)
 
 ## API Evangelist rating
 
-**Kin Score 31.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.5 |
+| Contract quality | 51.9 |
 | Contract governance | 11.4 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 25.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -193,9 +246,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -205,6 +258,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
 
