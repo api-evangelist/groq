@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Groq builds custom Language Processing Unit (LPU) silicon optimized for low-latency LLM inference. The GroqCloud API serves popular open models (Llama, GPT OSS, Whisper, Orpheus) at industry-leading tokens-per-second with an OpenAI-compatible interface.
+Groq builds custom Language Processing Unit (LPU) silicon optimized for low‑latency large‑language‑model inference, offering a fast, secure, and reliable AI inference cloud. The GroqCloud API provides OpenAI‑compatible endpoints for popular open models such as Llama, GPT‑OSS, Whisper, and Orpheus, delivering industry‑leading token‑per‑second throughput. Designed for production workloads, Groq’s platform emphasizes security (SOC 2 Type II compliance), high availability across multiple data centers, and flexible consumption options from bare‑metal to model‑as‑a‑service, enabling developers to integrate high‑performance AI capabilities into their applications.
 
 **Areas:** Artificial Intelligence · LLM · Inference · LPU · Low Latency · Real-Time
 
@@ -158,7 +158,7 @@ Postman and Open Collection request collections.
 - [GroqCloud Audio Reranking API](https://apis.io/collections/groq/open-groq-reranking-api/)
 - [GroqCloud Audio Responses API](https://apis.io/collections/groq/open-groq-responses-api/)
 
-#### Overlays (9)
+#### Overlays (10)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
@@ -169,6 +169,7 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Groq Files Api Phrasing Overlay](https://apis.io/overlays/groq/groq-files-api-phrasing-overlay/)
 - [Groq Fine Tuning Api Phrasing Overlay](https://apis.io/overlays/groq/groq-fine-tuning-api-phrasing-overlay/)
 - [Groq Models Api Phrasing Overlay](https://apis.io/overlays/groq/groq-models-api-phrasing-overlay/)
+- [Groq Openapi Overlay](https://apis.io/overlays/groq/groq-openapi-overlay/)
 - [Groq Reranking Api Phrasing Overlay](https://apis.io/overlays/groq/groq-reranking-api-phrasing-overlay/)
 - [Groq Responses Api Phrasing Overlay](https://apis.io/overlays/groq/groq-responses-api-phrasing-overlay/)
 
